@@ -1,0 +1,92 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+
+<head>
+  <title>Reservation Hotel Room</title>
+  <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+
+<body>
+  <h1>Reservation Hotel Room</h1>
+
+  <form action="#" method="post">
+
+    <fieldset>
+      <legend>Personal Data</legend>
+
+      <label>1. Name<br />
+        <input type="text" name="name" />
+      </label><br /><br />
+
+      <label>2. Gender<br />
+        <input type="radio" name="gender" value="Male" /> Male
+        <input type="radio" name="gender" value="Female" /> Female
+      </label><br /><br />
+
+      <label>3. Email Address<br />
+        <input type="text" name="email" />
+      </label><br /><br />
+
+      <label>4. Telp Number<br />
+        <input type="text" name="telp" />
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Reservation Room Form</legend>
+
+      <label>1. Reservation Name<br />
+        <input type="text" name="reservation_name" />
+      </label><br /><br />
+
+      <label>2. Booking Date<br />
+        <input type="text" name="booking_date" />
+      </label><br /><br />
+
+      <label>3. Room Type<br />
+        <select name="room_type">
+          <option>Deluxe</option>
+          <option>Superior</option>
+          <option>Suite</option>
+        </select>
+      </label><br /><br />
+
+      <label>4. Bed Type<br />
+        <select name="bed_type">
+          <option>Single bed</option>
+          <option>Double bed</option>
+        </select>
+      </label><br /><br />
+
+      <label>5. Breakfast<br />
+        <input type="radio" name="breakfast" value="with" /> With Breakfast
+        <input type="radio" name="breakfast" value="without" /> Without Breakfast
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Payment</legend>
+
+      <label>1. Check in date<br />
+        <input type="text" name="checkin" />
+      </label><br /><br />
+
+      <label>2. Check out date<br />
+        <input type="text" name="checkout" />
+      </label><br /><br />
+
+      <label>3. Payment Method<br />
+        <select name="payment_method">
+          <option>Cash</option>
+          <option>Credit Card</option>
+          <option>Transfer</option>
+        </select>
+      </label>
+    </fieldset>
+
+    <br />
+    <input type="submit" value="Submit" />
+  </form>
+</body>
+</html>
